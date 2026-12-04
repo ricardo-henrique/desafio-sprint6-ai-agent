@@ -1,6 +1,6 @@
-# Desafio sprint 6 - Desenvolvimento com Inteligência Artificial Generativa
+# Agente de finanças
 
-desafio que tem como objetivo desenvolver um agente de IA para resolver problemas reais do cotidiano.
+Agente de IA para registrar e gerenciar os seus gastos.
 
 ## Tecnologias Usadas
 
